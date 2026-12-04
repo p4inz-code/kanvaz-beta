@@ -1,0 +1,44 @@
+name: Apply to join
+description: Ask to become a beta tester or a contributor. Everyone is welcome.
+title: "Apply: "
+labels: ["application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Share only what you are happy to have visible. You can also email atharva.patil.cg@gmail.com instead.
+  - type: dropdown
+    id: role
+    attributes:
+      label: What would you like to do?
+      options:
+        - Beta tester
+        - Contributor
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: How do you use Kanvaz, or what do you do?
+      description: For example, "I do concept art and keep reference boards for every project."
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: What would you like to help with?
+      description: Testing, triaging issues, docs, translations, code, design feedback, anything.
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11, or Ubuntu 24.04
+  - type: dropdown
+    id: contact
+    attributes:
+      label: How should we reach you?
+      options:
+        - Here on GitHub
+        - Email (I will send you a message)
+        - Discord

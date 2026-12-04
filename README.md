@@ -1,7 +1,27 @@
-# Kanvaz beta testing
+# Kanvaz beta lab
 
-This repository is private. It is where Kanvaz test builds and your feedback live,
-and nobody outside the testers can see it. Thank you for helping.
+This is where Kanvaz test builds and your feedback live. It is open: anyone can
+download a test build, report a bug, or ask to join the team. Thank you for helping.
+
+## Join in
+
+You do not need permission to test. Download the newest pre-release under
+[Releases](../../releases), use it, and [open an issue](../../issues/new/choose).
+
+If you want to do more, apply:
+
+- **Beta tester.** You get each weekly build early and tell us what you find.
+- **Contributor.** You help with issues, triage, docs or code, and you have a say in
+  what gets built.
+
+Apply any of these ways, whichever suits you:
+
+- Open an **Apply to join** issue here.
+- Email atharva.patil.cg@gmail.com.
+- Join the [Discord](https://discord.gg/8UKt8s5FbW), if you like chat. It is optional.
+
+Tell us a little about how you use Kanvaz and what you would like to help with. No
+experience needed.
 
 ## The weekly rhythm
 
@@ -40,11 +60,13 @@ short screen recording helps a lot. If Kanvaz shows an error with a code, copy i
 
 ## Privacy
 
-Your reports stay in this repo. Test builds make no network calls except the ones the
-normal app makes, and nothing is sent anywhere automatically. Please do not attach
-boards that hold other people's private images.
+This repository is public, so everything you write here, including screenshots, can be
+seen by anyone. Please leave out boards with private or client images, and anything with
+your name or paths you do not want shown. If a report needs something private, email it
+instead. Test builds make no network calls except the ones the normal app makes, and
+nothing is sent anywhere automatically.
 
 ## Contact
 
-Open an issue here, or write to atharva.patil.cg@gmail.com. There is no Discord
-requirement and no group chat. Everything works from GitHub alone.
+Open an issue here, email atharva.patil.cg@gmail.com, or use the optional Discord. Every
+part of testing works from GitHub alone.
