@@ -1,0 +1,39 @@
+name: Weekly test report
+description: Your result for this week's test build. Please send one even if all was fine.
+title: "Week test report: "
+labels: ["weekly-report"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Build tested
+      description: The version on the release page, for example 9.9.0-beta.1
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Overall
+      options:
+        - Good to ship
+        - Small problems, fine to ship
+        - Not good to ship
+        - I could not test this week
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11, 125 percent scaling, one monitor
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What you tried and what worked
+  - type: textarea
+    id: problems
+    attributes:
+      label: Problems
+      description: One line each. File a separate bug report for anything serious.

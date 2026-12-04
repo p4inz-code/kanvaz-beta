@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in a test build did not work.
+labels: ["bug"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      placeholder: 9.9.0-beta.1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: The steps, as exactly as you remember them.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened?
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it?
+      options:
+        - Blocks the release (data loss, crash on start, cannot work)
+        - Annoying but I can work around it
+        - Small or cosmetic
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11, 125 percent scaling
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, recordings or error codes
+      description: Drag files here. Please leave out boards with private images.

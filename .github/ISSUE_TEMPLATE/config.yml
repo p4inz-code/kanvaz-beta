@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: The public issue tracker
+    url: https://github.com/p4inz-code/kanvaz/issues
+    about: For ideas and bugs in the released app, not test builds.
