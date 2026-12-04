@@ -23,6 +23,14 @@ Apply any of these ways, whichever suits you:
 Tell us a little about how you use Kanvaz and what you would like to help with. No
 experience needed.
 
+## How this works
+
+Kanvaz is free and open source, and it is made in spare time with no payment involved. The
+beta lab is a shared place, not a service. Nobody is promised a reply time, a fix or a
+release date, and nobody has to take part in any week. If it gets busy, that is great. If
+it stays quiet, that is fine too. Everything is offered as is, under the MIT licence, and
+you are free to contribute as much or as little as you like.
+
 ## The weekly rhythm
 
 Kanvaz ships at the weekend, so testing runs on a fixed week.
